@@ -1,0 +1,15 @@
+# OpenLane temp files
+tmp/
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+
+# Editor junk
+*.swp
+*~
+
+# OS junk
+.DS_Store

@@ -1,0 +1,1 @@
+set env PACKAGED_SCRIPT_0 openlane/scripts/openroad/gpl.tcl

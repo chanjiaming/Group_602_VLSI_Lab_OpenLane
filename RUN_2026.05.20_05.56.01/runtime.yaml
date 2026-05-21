@@ -1,0 +1,9 @@
+- status: 0 - openlane design prep
+  runtime_s: 1.36
+  runtime_ts: 0h0m1s362ms
+- status: 1 - synthesis - yosys
+  runtime_s: 10.84
+  runtime_ts: 0h0m10s840ms
+- status: 2 - sta - openroad
+  runtime_s: 0.58
+  runtime_ts: 0h0m0s585ms
